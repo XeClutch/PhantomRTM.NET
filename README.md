@@ -7,7 +7,7 @@
 >
 > This repository remains publicly available as a record of my early technical work and contributions to the Xbox 360 development community.
 >
-> Originally authored around 2014-2015 and uploaded to GitHub several years later.
+> Originally authored around 2016 and uploaded to GitHub several years later.
 
 # PhantomRTM.NET
 Fastest RTM library available for use with modified Xbox 360 consoles.
